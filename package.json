@@ -1,0 +1,27 @@
+{
+  "name": "graphql_federation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "concurrently \"tsx user.service.ts\" \"tsx product.service.ts\" \"tsx gateway.ts\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@apollo/gateway": "^2.14.3",
+    "@apollo/server": "^5.5.1",
+    "@apollo/subgraph": "^2.14.3",
+    "graphql": "^16.14.2",
+    "graphql-tag": "^2.12.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "tsx": "^4.23.12"
+  }
+}
